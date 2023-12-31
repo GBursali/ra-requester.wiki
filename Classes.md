@@ -49,7 +49,7 @@ An `Endpoint` instance represents a request with a specific path, encompassing d
 ## Usage
 To create an `Endpoint` conveniently, you must provide an [Endpoint Base](#EndpointBase) instance. You can instantiate this endpoint using the base class (refer to [Endpoint Types](#endpoint-types)).
 
-## Properties
+### Properties
 Various properties can be configured using specific functions:
 * **Body**
   * Chain your endpoint with `setBody(String body)`. Strings of a JSON object are also allowed.
