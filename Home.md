@@ -34,5 +34,3 @@ Explore how the framework supports schema-based validation of API responses. The
 ## Contributing to the Framework
 
 Contributions to the RestAssured Wrapper Framework are welcome! If you want to contribute, follow the guidelines outlined in the Contributing section of the README.
-
-Feel free to expand and customize this Wiki based on the specific needs of your project and users. Include additional sections, guidelines, or examples that will help users effectively utilize the framework.
