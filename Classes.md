@@ -37,3 +37,30 @@ For examples, please refer to the `tests` folder, which is regularly updated wit
 
 ## Extending EndpointBase
 If you wish to extend `EndpointBase` and introduce additional features, you can access all default settings via `getRawRequest()`. Ensure that you maintain the chain while adding settings to support readability.
+
+***
+
+# Endpoint
+This class represents a REST API endpoint, providing methods for configuring parameters, request types, adding a body, and incorporating validators for the specified endpoint.
+
+## Purpose
+An `Endpoint` instance represents a request with a specific path, encompassing details about method types, expected output schemas, and more.
+
+## Usage
+To create an `Endpoint` conveniently, you must provide an [Endpoint Base](#EndpointBase) instance. You can instantiate this endpoint using the base class (refer to [Endpoint Types](#endpoint-types)).
+
+## Properties
+Various properties can be configured using specific functions:
+* **Body**
+  * Chain your endpoint with `setBody(String body)`. Strings of a JSON object are also allowed.
+* **Parameters**
+  * If you have parameters for the request, you can send them to the `addParam(Map<String,String> kv)` function. Inside this function, use a `Map<String,String>`, a map of keys and values. Immutable variables are also allowed, such as `Map.of("k1","v1","k2","v2")`.
+* **Path**
+  * To change the path of the endpoint after creation, use the `withPath(String path)` function.
+* **Type**
+  * To alter the HTTP Method type of the request, use the `withType(MethodType type)` function. `MethodType` is an enum.
+* **Validator**
+  * If you want to validate the response JSON after receiving the response, upload the schema using the `withValidator(String schema)` function. For more information about validators, refer to the [Validators](#Validator) class.
+
+## Extending Endpoint
+Extending this class is not recommended as it relies on the [Endpoint Base](#endpointbase) class. However, if you still want to extend this class, check the `send()` function for an example of request execution to provide one.
