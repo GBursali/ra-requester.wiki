@@ -4,32 +4,34 @@ Welcome to the RestAssured Wrapper Wiki! This space provides additional document
 ## Table of Contents
 
 * [Introduction](#Introduction)
-*      [Setting Up Your Environment](#setting-up-your-environment)
-1.      [Creating Endpoints](#creating-endpoints)
-1.      [Handling JSON Data](#handling-json-data)
-1.      [DTO Best Practices](#dto-best-practices)
-1.      [Schema Validation](#schema-validation)
-1.      [Contributing to the Framework](#contributing-to-the-framework)
+* [Setting Up Your Environment](#setting-up-your-environment)
+* [Creating Endpoints](#creating-endpoints)
+* [Handling JSON Data](#handling-json-data)
+* [DTO Best Practices](#dto-best-practices)
+* [Schema Validation](#schema-validation)
+* [Contributing to the Framework](#contributing-to-the-framework)
 
-1. Introduction
+## Introduction
 
 The RestAssured Wrapper Framework simplifies the process of managing, creating, and editing Data Transfer Objects (DTOs) when interacting with RESTful APIs. This Wiki provides additional information to complement the README.
-2. Setting Up Your Environment
+
+## Setting Up Your Environment
 
 Before you start using the RestAssured Wrapper Framework, ensure you have Java and Maven installed on your machine. You can follow the steps outlined in the Getting Started section of the README to set up your environment.
-3. Creating Endpoints
+
+## Creating Endpoints
 
 The framework provides a flexible approach to creating and managing API endpoints. Refer to the Usage section in the README for detailed instructions on creating a Base and defining endpoints.
-4. Handling JSON Data
+## Handling JSON Data
 
 Learn about the utility classes available for handling JSON content, including validation and manipulation. Check the JSON Utilities section in the README for an overview.
-5. DTO Best Practices
+## DTO Best Practices
 
 When working with Data Transfer Objects (DTOs), follow the best practices outlined in the DTO Handling section. This includes creating DTO classes and utilizing them in your tests.
-6. Schema Validation
+## Schema Validation
 
 Explore how the framework supports schema-based validation of API responses. The Schema Validation section in the README provides insights into this feature.
-7. Contributing to the Framework
+## Contributing to the Framework
 
 Contributions to the RestAssured Wrapper Framework are welcome! If you want to contribute, follow the guidelines outlined in the Contributing section of the README.
 
