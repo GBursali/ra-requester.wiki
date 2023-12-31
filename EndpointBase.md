@@ -11,7 +11,7 @@ The simplest form of an `EndpointBase` involves providing a Base URI:
 
 ### Additional Properties
 
-### `withJsonBasePath(Path jsonBasePath)`
+#### `withJsonBasePath(Path jsonBasePath)`
 Provides a base path for the JSON files. Every endpoint made with JSON (see makeWithJson) uses this path as the folder.
 
 #### `withCookie(Cookie)`
