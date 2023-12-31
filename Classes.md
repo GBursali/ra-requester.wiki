@@ -11,26 +11,26 @@ The simplest form of an `EndpointBase` involves providing a Base URI:
 
 ### Additional Properties
 
-#### `withJsonBasePath(Path jsonBasePath)`
-Provides a base path for the JSON files. Every endpoint made with JSON (see makeWithJson) uses this path as the folder.
+* `withJsonBasePath(Path jsonBasePath)`
+  * Provides a base path for the JSON files. Every endpoint made with JSON (see makeWithJson) uses this path as the folder.
 
-#### `withCookie(Cookie)`
-This function enables you to add a cookie jar for all your requests. This can be beneficial for chaining requests.
+* `withCookie(Cookie)`
+  * This function enables you to add a cookie jar for all your requests. This can be beneficial for chaining requests.
 
-#### `getRawRequest()`
-This function returns the initial specification from the RestAssured library. Using this specification, you can configure other settings such as multipart, CSRF, content type, etc.
+* `getRawRequest()`
+  * This function returns the initial specification from the RestAssured library. Using this specification, you can configure other settings such as multipart, CSRF, content type, etc.
 
 ### Endpoint Types
 Various types of endpoints can be created using a Base.
 
-#### `makeWithPath(String path)`
-Creates a new Endpoint with the specified path relative to the base URL.
+* `makeWithPath(String path)`
+  * Creates a new Endpoint with the specified path relative to the base URL.
 
-#### `makeWithJson(Path jsonPath)`
-Creates a new Endpoint with the JSON data from the specified file.
+* `makeWithJson(Path jsonPath)`
+  * Creates a new Endpoint with the JSON data from the specified file.
 
-#### `makeWithJson(String jsonPath)`
-And overloaded function, where you can use `String` instead of the `Path`.
+* `makeWithJson(String jsonPath)`
+  * And overloaded function, where you can use `String` instead of the `Path`.
 
 ## Examples
 For examples, please refer to the `tests` folder, which is regularly updated with every new feature. Keep in mind that we utilize various public APIs, so a unique base is employed for each test.
